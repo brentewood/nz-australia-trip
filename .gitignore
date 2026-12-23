@@ -1,0 +1,11 @@
+itinerary.md
+journal/
+*.dng
+*.DNG
+*.png.bak
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+.playwright-mcp/
