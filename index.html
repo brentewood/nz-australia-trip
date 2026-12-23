@@ -1,252 +1,161 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Wood Family · New Zealand &amp; Australia</title>
-  <meta name="description" content="Travel journal of Brent, Teresa, Dylan, and Sophia Wood in New Zealand and Australia, December 2026 to January 2027.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="css/style.css">
-  
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Zealand &amp; Australia · The Wood Family Travel Log</title>
+<meta name="description" content="Travel log of Brent, Teresa, Dylan &amp; Sophia's trip to New Zealand and Australia, 22 December 2026 – 26 January 2027.">
+<meta name="theme-color" content="#102a22">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
-<body>
-  <a class="skip" href="#content">Skip to journal</a>
-  <header class="hero">
-  <div class="hero-photo" style="background-image:url('media/hero.jpg')"></div>
-  <div class="hero-shade"></div>
-  <div class="hero-copy">
-    <p class="kicker">A family travel journal</p>
-    <h1>The Wood Family<span>New Zealand &amp; Australia</span></h1>
-    <p class="hero-family">Brent, Teresa, Dylan &amp; Sophia</p>
-    <p class="hero-dates">22 December 2026 — 26 January 2027</p>
-    <p class="hero-status">Latest: Thursday, 24 December 2026 · Day 2 — Auckland arrival, then on toward Rotorua</p>
+<body class="theme-nz" id="top">
+<a class="skip" href="#main">Skip to the log</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top"><svg class="fern" viewBox="0 0 40 64" aria-hidden="true" focusable="false"><path d="M20 62 C20 44 19 26 22 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><g fill="currentColor"><path d="M20 52 C12 52 6 48 3 42 C10 42 17 46 20 52Z"/><path d="M20 52 C28 51 34 47 37 41 C30 41 23 46 20 52Z"/><path d="M20 43 C12 43 6 39 3 33 C10 33 17 37 20 43Z"/><path d="M20 43 C28 42 34 38 37 32 C30 32 23 37 20 43Z"/><path d="M20.5 34 C13 34 7 30 4.5 24 C11 24 18 28 20.5 34Z"/><path d="M20.5 34 C28 33 34 29 36.5 23 C30 23 23 28 20.5 34Z"/><path d="M21 25 C14 25 9 21 7 16 C13 16 19 19 21 25Z"/><path d="M21 25 C28 24 33 20 35 15 C29 15 23 19 21 25Z"/><path d="M21.5 16 C16 16 12 13 10.5 8.5 C15 8.5 20 11 21.5 16Z"/><path d="M21.5 16 C27 15 31 12 32.5 7.5 C27.5 7.5 23 11 21.5 16Z"/><path d="M22 8 C22 5 22.5 3 23.5 1.5 C24.5 3.5 24 6 22 8Z"/></g></svg><span>Wood Family Travel Log <small>· NZ &amp; Australia</small></span></a>
+    <nav class="daynav" aria-label="Days"><a href="#day-2026-12-22">22 Dec</a><a href="#day-2026-12-24">24 Dec</a></nav>
   </div>
 </header>
-<nav class="day-nav" aria-label="Trip days"><a class="day-chip is-active" href="index.html">Overview</a><a class="day-chip" href="days/2026-12-22.html">22 Dec</a><a class="day-chip" href="days/2026-12-24.html">24 Dec</a></nav>
-<main id="content" class="wrap">
-  <section class="intro">
-    <p>Brent, Teresa, Dylan, and Sophia are traveling from Phoenix to New Zealand and Australia. This journal is updated as the trip unfolds: each day brings notes, photographs, and the places they have been.</p>
-    <p class="date-line">There is no 23 December entry. Overnight on the flight from Los Angeles to Auckland, the family crossed the International Date Line and skipped that calendar day.</p>
-  </section>
-  <section class="map-panel">
-    <div class="section-head">
-      <p class="eyebrow">Route so far</p>
-      <h2>Where the journal has been</h2>
-    </div>
-    <div id="route-map" class="route-map" role="img" aria-label="Map of journal locations so far"></div>
-  </section>
-  <section class="day-index">
-    <div class="section-head">
-      <p class="eyebrow">Journal</p>
-      <h2>Days so far</h2>
-    </div>
-    <div class="day-cards"><a class="day-card" href="days/2026-12-22.html">
-  <span class="when">Tuesday, 22 December 2026</span>
-  <strong>Day 1 — Travel Day: Phoenix → Los Angeles → Auckland</strong>
-  <span>Phoenix Sky Harbor International Airport (PHX), Terminal 3 · Los Angeles International Airport (LAX), Terminal 7 -&gt; Terminal B · Aboard Air New Zealand NZ 5, LAX to Auckland</span>
-  <em>9 photos</em>
-</a>
-<a class="day-card" href="days/2026-12-24.html">
-  <span class="when">Thursday, 24 December 2026</span>
-  <strong>Day 2 — Auckland arrival, then on toward Rotorua</strong>
-  <span>Auckland Airport (AKL), International Terminal · Auckland Airport (AKL), Domestic Terminal</span>
-  <em>6 photos</em>
-</a></div>
-  </section>
-  <section class="route-ahead">
-    <div class="section-head">
-      <p class="eyebrow">Still ahead</p>
-      <h2>The planned route</h2>
-    </div>
-    <ol class="route-list"><li><span class="when">24–27 Dec</span><strong>Rotorua</strong><span>Lakes, geothermal country, and a few days on the North Island.</span></li>
-<li><span class="when">28–29 Dec</span><strong>Dunedin</strong><span>South Island arrival and the Otago Peninsula.</span></li>
-<li><span class="when">30 Dec–2 Jan</span><strong>Queenstown</strong><span>Alpine town days, including Milford Sound and New Year.</span></li>
-<li><span class="when">3–5 Jan</span><strong>Aoraki / Mount Cook</strong><span>Mackenzie Country and the national park.</span></li>
-<li><span class="when">6–7 Jan</span><strong>Christchurch</strong><span>Garden city pause before the family splits for a few days.</span></li>
-<li><span class="when">8–10 Jan</span><strong>Nelson &amp; Abel Tasman</strong><span>Teresa and Brent continue north; Dylan and Sophia head home.</span></li>
-<li><span class="when">11–14 Jan</span><strong>Sydney</strong><span>Harbour city days for Teresa and Brent.</span></li>
-<li><span class="when">15–19 Jan</span><strong>Adelaide Hills &amp; Kangaroo Island</strong><span>South Australia, then the island.</span></li>
-<li><span class="when">20–26 Jan</span><strong>Melbourne, then home</strong><span>Last Australian stop, then the flight back to Phoenix.</span></li></ol>
-  </section>
-  <section class="day" id="day-2026-12-22">
-  <header class="day-head">
-    <p class="eyebrow">Tuesday, 22 December 2026</p>
-    <h2><a href="days/2026-12-22.html">Day 1 — Travel Day: Phoenix → Los Angeles → Auckland</a></h2>
-    <p class="places">Phoenix Sky Harbor International Airport (PHX), Terminal 3 · Los Angeles International Airport (LAX), Terminal 7 -&gt; Terminal B · Aboard Air New Zealand NZ 5, LAX to Auckland</p>
-  </header>
-  <article class="entry" id="2026-12-22-01">
-  <header class="entry-head">
-    <p class="entry-time">3:06 PM MST</p>
-    <h3>Phoenix Sky Harbor International Airport (PHX), Terminal 3</h3>
-    <span class="coords">33.4356, -112.0093</span>
-  </header>
-  <p class="note">At the airport. Departing PHX on NZ 9722 to LAX, then NZ 5 to Auckland.</p>
-  <div class="gallery"><figure class="photo">
-  <button class="photo-open" type="button" data-full="media/2026-12-22/photos/01-phx-airport.jpg" data-caption="" aria-label="Open photo">
-    <img src="media/2026-12-22/thumbs/01-phx-airport.jpg" alt="Phoenix Sky Harbor International Airport (PHX), Terminal 3" loading="lazy" width="900" height="600">
-  </button>
-  
-</figure>
-<figure class="photo">
-  <button class="photo-open" type="button" data-full="media/2026-12-22/photos/02-phx-airport.jpg" data-caption="" aria-label="Open photo">
-    <img src="media/2026-12-22/thumbs/02-phx-airport.jpg" alt="Phoenix Sky Harbor International Airport (PHX), Terminal 3" loading="lazy" width="900" height="600">
-  </button>
-  
-</figure></div>
-  <figure class="map-snap">
-  <button class="photo-open" type="button" data-full="media/2026-12-22/maps/01-phx-airport-map.jpg" data-caption="Map snapshot: Phoenix Sky Harbor International Airport (PHX), Terminal 3" aria-label="Open map snapshot">
-    <img src="media/2026-12-22/maps/01-phx-airport-map.jpg" alt="Map snapshot: Phoenix Sky Harbor International Airport (PHX), Terminal 3" loading="lazy">
-  </button>
-  <figcaption>Where we were</figcaption>
-</figure>
-</article>
-<article class="entry" id="2026-12-22-02">
-  <header class="entry-head">
-    <p class="entry-time">5:40 PM PT</p>
-    <h3>Los Angeles International Airport (LAX), Terminal 7 -&gt; Terminal B</h3>
-    <span class="coords">33.9434, -118.4081</span>
-  </header>
-  <p class="note">Landed at LAX (early!). Heading to Terminal B (Tom Bradley) for Air New Zealand NZ 5 to Auckland at 8:00 PM PST.</p>
-  <div class="gallery"><figure class="photo">
-  <button class="photo-open" type="button" data-full="media/2026-12-22/photos/03-flight-phx-lax-brent-teresa-sophia.jpg" data-caption="Brent, Teresa, and Sophia on flight PHX -&gt; LAX (exit row)" aria-label="Open photo">
-    <img src="media/2026-12-22/thumbs/03-flight-phx-lax-brent-teresa-sophia.jpg" alt="Brent, Teresa, and Sophia on flight PHX -&gt; LAX (exit row)" loading="lazy" width="900" height="600">
-  </button>
-  <figcaption>Brent, Teresa, and Sophia on flight PHX -&gt; LAX (exit row)</figcaption>
-</figure>
-<figure class="photo">
-  <button class="photo-open" type="button" data-full="media/2026-12-22/photos/04-flight-phx-lax-brent-dylan.jpg" data-caption="Brent and Dylan on flight PHX -&gt; LAX" aria-label="Open photo">
-    <img src="media/2026-12-22/thumbs/04-flight-phx-lax-brent-dylan.jpg" alt="Brent and Dylan on flight PHX -&gt; LAX" loading="lazy" width="900" height="600">
-  </button>
-  <figcaption>Brent and Dylan on flight PHX -&gt; LAX</figcaption>
-</figure>
-<figure class="photo">
-  <button class="photo-open" type="button" data-full="media/2026-12-22/photos/05-lax-connecting-flight-nz5-gate132.jpg" data-caption="Connecting flights screen: Auckland (AKL), NZ5, 8:00 PM, Gate 132, Terminal B, On Time" aria-label="Open photo">
-    <img src="media/2026-12-22/thumbs/05-lax-connecting-flight-nz5-gate132.jpg" alt="Connecting flights screen: Auckland (AKL), NZ5, 8:00 PM, Gate 132, Terminal B, On Time" loading="lazy" width="900" height="600">
-  </button>
-  <figcaption>Connecting flights screen: Auckland (AKL), NZ5, 8:00 PM, Gate 132, Terminal B, On Time</figcaption>
-</figure>
-<figure class="photo">
-  <button class="photo-open" type="button" data-full="media/2026-12-22/photos/06-lax-gate132-teresa-boarding.jpg" data-caption="Teresa at LAX Gate 132 waiting to board Air New Zealand NZ 5 to Auckland" aria-label="Open photo">
-    <img src="media/2026-12-22/thumbs/06-lax-gate132-teresa-boarding.jpg" alt="Teresa at LAX Gate 132 waiting to board Air New Zealand NZ 5 to Auckland" loading="lazy" width="900" height="600">
-  </button>
-  <figcaption>Teresa at LAX Gate 132 waiting to board Air New Zealand NZ 5 to Auckland</figcaption>
-</figure>
-<figure class="photo">
-  <button class="photo-open" type="button" data-full="media/2026-12-22/photos/07-lax-gate132-dylan-sophia-boarding.jpg" data-caption="Dylan and Sophia in the boarding line at LAX Terminal B Gate 132 (with Teresa behind them)" aria-label="Open photo">
-    <img src="media/2026-12-22/thumbs/07-lax-gate132-dylan-sophia-boarding.jpg" alt="Dylan and Sophia in the boarding line at LAX Terminal B Gate 132 (with Teresa behind them)" loading="lazy" width="900" height="600">
-  </button>
-  <figcaption>Dylan and Sophia in the boarding line at LAX Terminal B Gate 132 (with Teresa behind them)</figcaption>
-</figure>
-<figure class="photo">
-  <button class="photo-open" type="button" data-full="media/2026-12-22/photos/08-lax-terminal-b-brent-selfie.jpg" data-caption="Brent selfie in LAX Terminal B (Santa Monica Brew Works / AMERICA!)" aria-label="Open photo">
-    <img src="media/2026-12-22/thumbs/08-lax-terminal-b-brent-selfie.jpg" alt="Brent selfie in LAX Terminal B (Santa Monica Brew Works / AMERICA!)" loading="lazy" width="900" height="600">
-  </button>
-  <figcaption>Brent selfie in LAX Terminal B (Santa Monica Brew Works / AMERICA!)</figcaption>
-</figure></div>
-  <figure class="map-snap">
-  <button class="photo-open" type="button" data-full="media/2026-12-22/maps/02-lax-airport-map.jpg" data-caption="Map snapshot: Los Angeles International Airport (LAX), Terminal 7 -&gt; Terminal B" aria-label="Open map snapshot">
-    <img src="media/2026-12-22/maps/02-lax-airport-map.jpg" alt="Map snapshot: Los Angeles International Airport (LAX), Terminal 7 -&gt; Terminal B" loading="lazy">
-  </button>
-  <figcaption>Where we were</figcaption>
-</figure>
-</article>
-<article class="entry" id="2026-12-22-03">
-  <header class="entry-head">
-    <p class="entry-time">8:31 PM PT</p>
-    <h3>Aboard Air New Zealand NZ 5, LAX to Auckland</h3>
-    
-  </header>
-  <p class="note">Champagne toast on board. Sophia: &quot;free champagne bitches&quot; (Brent: &quot;Hahah&quot;).</p>
-  <div class="gallery"><figure class="photo">
-  <button class="photo-open" type="button" data-full="media/2026-12-22/photos/09-nz5-champagne-sophia-teresa.jpg" data-caption="Sophia and Teresa toasting with champagne on NZ 5" aria-label="Open photo">
-    <img src="media/2026-12-22/thumbs/09-nz5-champagne-sophia-teresa.jpg" alt="Sophia and Teresa toasting with champagne on NZ 5" loading="lazy" width="900" height="600">
-  </button>
-  <figcaption>Sophia and Teresa toasting with champagne on NZ 5</figcaption>
-</figure></div>
-  
-</article>
-</section>
-<section class="day" id="day-2026-12-24">
-  <header class="day-head">
-    <p class="eyebrow">Thursday, 24 December 2026</p>
-    <h2><a href="days/2026-12-24.html">Day 2 — Auckland arrival, then on toward Rotorua</a></h2>
-    <p class="places">Auckland Airport (AKL), International Terminal · Auckland Airport (AKL), Domestic Terminal</p>
-  </header>
-  <article class="entry" id="2026-12-24-01">
-  <header class="entry-head">
-    <p class="entry-time">5:58 AM NZDT</p>
-    <h3>Auckland Airport (AKL), International Terminal</h3>
-    <span class="coords">-37.0048, 174.7850</span>
-  </header>
-  <p class="note">Landed in Auckland on Air New Zealand NZ 5 from LAX. Next: NZ 5151 to Rotorua at 8:45 AM from the Domestic Terminal.</p>
-  <div class="gallery"><figure class="photo">
-  <button class="photo-open" type="button" data-full="media/2026-12-24/photos/01-akl-arrival.jpg" data-caption="Sunrise over New Zealand from the window of NZ 5 on approach to Auckland" aria-label="Open photo">
-    <img src="media/2026-12-24/thumbs/01-akl-arrival.jpg" alt="Sunrise over New Zealand from the window of NZ 5 on approach to Auckland" loading="lazy" width="900" height="600">
-  </button>
-  <figcaption>Sunrise over New Zealand from the window of NZ 5 on approach to Auckland</figcaption>
-</figure></div>
-  <figure class="map-snap">
-  <button class="photo-open" type="button" data-full="media/2026-12-24/maps/01-akl-airport-map.jpg" data-caption="Map snapshot: Auckland Airport (AKL), International Terminal" aria-label="Open map snapshot">
-    <img src="media/2026-12-24/maps/01-akl-airport-map.jpg" alt="Map snapshot: Auckland Airport (AKL), International Terminal" loading="lazy">
-  </button>
-  <figcaption>Where we were</figcaption>
-</figure>
-</article>
-<article class="entry" id="2026-12-24-02">
-  <header class="entry-head">
-    <p class="entry-time">7:39 AM NZDT</p>
-    <h3>Auckland Airport (AKL), Domestic Terminal</h3>
-    <span class="coords">-37.0061, 174.7923</span>
-  </header>
-  <p class="note">Brent: &quot;Dylan and Sophia wait for our flight in Auckland to Rotorua.&quot; Waiting for NZ 5151, departing 8:45 AM NZDT.</p>
-  <div class="gallery"><figure class="photo">
-  <button class="photo-open" type="button" data-full="media/2026-12-24/photos/02-akl-dylan-sophia-waiting.jpg" data-caption="Dylan and Sophia at a café in Auckland Airport while waiting for NZ 5151 to Rotorua" aria-label="Open photo">
-    <img src="media/2026-12-24/thumbs/02-akl-dylan-sophia-waiting.jpg" alt="Dylan and Sophia at a café in Auckland Airport while waiting for NZ 5151 to Rotorua" loading="lazy" width="900" height="600">
-  </button>
-  <figcaption>Dylan and Sophia at a café in Auckland Airport while waiting for NZ 5151 to Rotorua</figcaption>
-</figure>
-<figure class="photo">
-  <button class="photo-open" type="button" data-full="media/2026-12-24/photos/03-akl-teresa-cafe.jpg" data-caption="Teresa in the café at Auckland Airport while waiting for NZ 5151 to Rotorua" aria-label="Open photo">
-    <img src="media/2026-12-24/thumbs/03-akl-teresa-cafe.jpg" alt="Teresa in the café at Auckland Airport while waiting for NZ 5151 to Rotorua" loading="lazy" width="900" height="600">
-  </button>
-  <figcaption>Teresa in the café at Auckland Airport while waiting for NZ 5151 to Rotorua</figcaption>
-</figure>
-<figure class="photo">
-  <button class="photo-open" type="button" data-full="media/2026-12-24/photos/04-akl-cafe-brent-sophia.jpg" data-caption="Brent and Sophia selfie at the Little Gypsy café, Auckland Airport" aria-label="Open photo">
-    <img src="media/2026-12-24/thumbs/04-akl-cafe-brent-sophia.jpg" alt="Brent and Sophia selfie at the Little Gypsy café, Auckland Airport" loading="lazy" width="900" height="600">
-  </button>
-  <figcaption>Brent and Sophia selfie at the Little Gypsy café, Auckland Airport</figcaption>
-</figure>
-<figure class="photo">
-  <button class="photo-open" type="button" data-full="media/2026-12-24/photos/05-akl-cafe-brent-teresa-dylan.jpg" data-caption="Brent selfie with Teresa and Dylan at the café, Auckland Airport" aria-label="Open photo">
-    <img src="media/2026-12-24/thumbs/05-akl-cafe-brent-teresa-dylan.jpg" alt="Brent selfie with Teresa and Dylan at the café, Auckland Airport" loading="lazy" width="900" height="600">
-  </button>
-  <figcaption>Brent selfie with Teresa and Dylan at the café, Auckland Airport</figcaption>
-</figure>
-<figure class="photo">
-  <button class="photo-open" type="button" data-full="media/2026-12-24/photos/06-akl-cafe-brent-dylan-sophia.jpg" data-caption="Brent selfie with Dylan and Sophia at the Tuatara bar, Auckland Airport" aria-label="Open photo">
-    <img src="media/2026-12-24/thumbs/06-akl-cafe-brent-dylan-sophia.jpg" alt="Brent selfie with Dylan and Sophia at the Tuatara bar, Auckland Airport" loading="lazy" width="900" height="600">
-  </button>
-  <figcaption>Brent selfie with Dylan and Sophia at the Tuatara bar, Auckland Airport</figcaption>
-</figure></div>
-  
-</article>
-</section>
-</main>
-<footer class="site-foot">
-  <p>Wood family journal · New Zealand &amp; Australia · 2026–2027</p>
-</footer>
-  <div class="lightbox" id="lightbox" hidden>
-    <button class="lightbox-close" type="button" aria-label="Close photo">Close</button>
-    <button class="lightbox-prev" type="button" aria-label="Previous photo">‹</button>
-    <img alt="">
-    <button class="lightbox-next" type="button" aria-label="Next photo">›</button>
-    <p class="lightbox-caption"></p>
+
+<section class="hero">
+  <img class="hero-bg" src="assets/img/hero.jpg" alt="" aria-hidden="true">
+  <div class="hero-inner">
+    <p class="eyebrow"><svg class="koru" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 29 C7 29 3 22 4.5 15.5 C6 9.5 12 6.5 17 8.5 C21 10 22.5 15 20 18.5 C18.2 21 14.5 21 13.2 18.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M16 29 C24 28.5 28.5 22 28 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg> A family travel log</p>
+    <h1>New Zealand <em>&amp;</em> Australia</h1>
+    <p class="family">Brent, Teresa, Dylan &amp; Sophia Wood</p>
+    <p class="dates">22 December 2026 – 26 January 2027</p>
+    <ul class="hero-stats">
+      <li><b>2</b>days logged</li>
+      <li><b>6</b>log entries</li>
+      <li><b>18</b>photos</li>
+      <li><b>3</b>stops on the map</li>
+    </ul>
   </div>
-  <script src="vendor/leaflet/leaflet.js"></script>
-  <script src="js/site.js"></script>
+  <svg class="hero-wave" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C 240 40 480 4 720 18 C 960 32 1200 8 1440 24 L1440 40 L0 40Z" fill="currentColor"/></svg>
+</section>
+
+<main id="main">
+  <section class="route" aria-labelledby="route-h">
+    <h2 class="section-title" id="route-h"><svg class="koru" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 29 C7 29 3 22 4.5 15.5 C6 9.5 12 6.5 17 8.5 C21 10 22.5 15 20 18.5 C18.2 21 14.5 21 13.2 18.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M16 29 C24 28.5 28.5 22 28 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg> The route so far</h2>
+    <p class="section-sub">From Phoenix across the Pacific to New Zealand. Updated as the trip goes along.</p>
+    <div class="route-grid">
+      <svg class="route-map" viewBox="0 0 720 440" role="img" aria-label="Route overview: Phoenix → Los Angeles → Auckland" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dcebe9"/><stop offset="1" stop-color="#c9dfe3"/></linearGradient></defs><rect width="720" height="440" fill="url(#ocean)"/><line x1="0" y1="429.6" x2="720" y2="429.6" stroke="#ffffff" stroke-opacity=".55"/><text x="6" y="425.6" font-size="11" fill="#5b7d84" font-family="sans-serif">45°S</text><line x1="0" y1="356.3" x2="720" y2="356.3" stroke="#ffffff" stroke-opacity=".55"/><text x="6" y="352.3" font-size="11" fill="#5b7d84" font-family="sans-serif">30°S</text><line x1="0" y1="283.0" x2="720" y2="283.0" stroke="#ffffff" stroke-opacity=".55"/><text x="6" y="279.0" font-size="11" fill="#5b7d84" font-family="sans-serif">15°S</text><line x1="0" y1="209.8" x2="720" y2="209.8" stroke="#ffffff" stroke-opacity=".55"/><text x="6" y="205.8" font-size="11" fill="#5b7d84" font-family="sans-serif">Equator</text><line x1="0" y1="136.5" x2="720" y2="136.5" stroke="#ffffff" stroke-opacity=".55"/><text x="6" y="132.5" font-size="11" fill="#5b7d84" font-family="sans-serif">15°N</text><line x1="0" y1="63.2" x2="720" y2="63.2" stroke="#ffffff" stroke-opacity=".55"/><text x="6" y="59.2" font-size="11" fill="#5b7d84" font-family="sans-serif">30°N</text><line x1="206.8" y1="0" x2="206.8" y2="440" stroke="#2f7390" stroke-opacity=".45" stroke-dasharray="2 5"/><text x="211.8" y="432" font-size="11" fill="#2f7390" font-family="sans-serif">International Date Line</text><path d="M538.7 46.4 Q523.3 41.5 507.4 44.0" fill="none" stroke="#b8673f" stroke-width="3" stroke-linecap="round"/><path d="M507.4 44.0 Q302.8 178.1 181.3 390.5" fill="none" stroke="#b8673f" stroke-width="3" stroke-linecap="round"/><path d="M181.3 390.5 Q184.2 394.1 188.5 396.0" fill="none" stroke="#4f8468" stroke-width="2.4" stroke-dasharray="5 6" stroke-linecap="round"/><circle cx="188.5" cy="396.0" r="4.5" fill="#f7f2e7" stroke="#4f8468" stroke-width="2"/><text x="198.5" y="414.0" text-anchor="start" font-size="12.5" fill="#2a5d49" font-family="sans-serif">Rotorua</text><circle cx="538.7" cy="46.4" r="8" fill="#1f4a3a" stroke="#fff" stroke-width="2.5"/><text x="538.7" y="50.4" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff" font-family="sans-serif">1</text><text x="550.7" y="51.4" text-anchor="start" font-size="14" font-weight="700" fill="#173a2e" font-family="sans-serif" paint-order="stroke" stroke="#eef5f3" stroke-width="3">Phoenix</text><circle cx="507.4" cy="44.0" r="8" fill="#1f4a3a" stroke="#fff" stroke-width="2.5"/><text x="507.4" y="48.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff" font-family="sans-serif">2</text><text x="495.4" y="49.0" text-anchor="end" font-size="14" font-weight="700" fill="#173a2e" font-family="sans-serif" paint-order="stroke" stroke="#eef5f3" stroke-width="3">Los Angeles</text><circle cx="181.3" cy="390.5" r="8" fill="#b8673f" stroke="#fff" stroke-width="2.5"/><text x="181.3" y="394.5" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff" font-family="sans-serif">3</text><text x="168.3" y="382.5" text-anchor="end" font-size="14" font-weight="700" fill="#173a2e" font-family="sans-serif" paint-order="stroke" stroke="#eef5f3" stroke-width="3">Auckland</text></svg>
+      <ol class="route-list"><li class=""><a href="#day-2026-12-22"><span class="stop-name">Phoenix</span></a><span class="stop-meta">Tuesday, 22 December 2026 · 3:06 PM MST</span></li><li class=""><a href="#day-2026-12-22"><span class="stop-name">Los Angeles</span></a><span class="stop-meta">Tuesday, 22 December 2026 · 5:40 PM PST</span></li><li class="current"><a href="#day-2026-12-24"><span class="stop-name">Auckland</span></a><span class="stop-meta">Thursday, 24 December 2026 · 5:58 AM NZDT · latest stop</span></li></ol>
+    </div>
+    <p class="legend"><span><i></i> Travelled</span><span><i class="plan"></i> Still to come (planned)</span><span><b class="dot cur"></b> Latest stop</span></p>
+  </section>
+
+  <div class="part part-nz"><span class="part-label"><svg class="fern" viewBox="0 0 40 64" aria-hidden="true" focusable="false"><path d="M20 62 C20 44 19 26 22 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><g fill="currentColor"><path d="M20 52 C12 52 6 48 3 42 C10 42 17 46 20 52Z"/><path d="M20 52 C28 51 34 47 37 41 C30 41 23 46 20 52Z"/><path d="M20 43 C12 43 6 39 3 33 C10 33 17 37 20 43Z"/><path d="M20 43 C28 42 34 38 37 32 C30 32 23 37 20 43Z"/><path d="M20.5 34 C13 34 7 30 4.5 24 C11 24 18 28 20.5 34Z"/><path d="M20.5 34 C28 33 34 29 36.5 23 C30 23 23 28 20.5 34Z"/><path d="M21 25 C14 25 9 21 7 16 C13 16 19 19 21 25Z"/><path d="M21 25 C28 24 33 20 35 15 C29 15 23 19 21 25Z"/><path d="M21.5 16 C16 16 12 13 10.5 8.5 C15 8.5 20 11 21.5 16Z"/><path d="M21.5 16 C27 15 31 12 32.5 7.5 C27.5 7.5 23 11 21.5 16Z"/><path d="M22 8 C22 5 22.5 3 23.5 1.5 C24.5 3.5 24 6 22 8Z"/></g></svg>Aotearoa New Zealand</span></div><section class="day" id="day-2026-12-22" data-country="nz">
+<header class="day-head">
+<div class="dateblock"><span class="dow">Tue</span><span class="dnum">22</span><span class="mon">Dec 2026</span></div>
+<div><p class="day-kicker">Day 1 · Tuesday, 22 December 2026</p><h2>Travel Day: Phoenix → Los Angeles → Auckland</h2></div>
+<ul class="day-places"><li>Phoenix</li><li>Los Angeles</li><li>NZ 5 to Auckland</li></ul>
+<p class="day-meta">3 log entries · 9 photos · times are local</p>
+</header>
+<div class="log">
+<article class="entry">
+<div class="entry-head">
+<time datetime="2026-12-22T15:06:45-07:00">3:06 PM<span class="tz">MST</span></time>
+<h3>Phoenix Sky Harbor International Airport (PHX), Terminal 3</h3></div>
+<div class="flow has-map"><div class="flow-text">
+<div class="entry-note family-note"><span class="note-label">From the family</span><p>At the airport. Departing PHX on NZ 9722 to LAX, then NZ 5 to Auckland.</p></div>
+<div class="gallery n2"><figure class="photo"><a href="assets/img/2026-12-22/01-phx-airport.jpg" data-lb data-caption="Brent, Dylan, Sophia and Teresa at Phoenix Sky Harbor, Terminal 3"><img src="assets/img/2026-12-22/01-phx-airport-thumb.jpg" srcset="assets/img/2026-12-22/01-phx-airport-thumb.jpg 900w, assets/img/2026-12-22/01-phx-airport.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="506" alt="Brent, Dylan, Sophia and Teresa at Phoenix Sky Harbor, Terminal 3" loading="lazy" decoding="async"></a><figcaption>Brent, Dylan, Sophia and Teresa at Phoenix Sky Harbor, Terminal 3</figcaption></figure><figure class="photo"><a href="assets/img/2026-12-22/02-phx-airport.jpg" data-lb data-caption="The family at the check-in counters, Phoenix Sky Harbor"><img src="assets/img/2026-12-22/02-phx-airport-thumb.jpg" srcset="assets/img/2026-12-22/02-phx-airport-thumb.jpg 900w, assets/img/2026-12-22/02-phx-airport.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="506" alt="The family at the check-in counters, Phoenix Sky Harbor" loading="lazy" decoding="async"></a><figcaption>The family at the check-in counters, Phoenix Sky Harbor</figcaption></figure></div>
+</div>
+<figure class="map"><a href="assets/img/2026-12-22/01-phx-airport-map.jpg" data-lb data-caption="Map: Phoenix Sky Harbor International Airport (PHX), Terminal 3"><img src="assets/img/2026-12-22/01-phx-airport-map.jpg" width="720" height="480" alt="Map snapshot showing Phoenix Sky Harbor International Airport (PHX), Terminal 3" loading="lazy" decoding="async"></a><figcaption>Map: Phoenix Sky Harbor International Airport (PHX), Terminal 3</figcaption></figure>
+</div>
+<aside class="about"><p class="about-label"><svg class="koru" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 29 C7 29 3 22 4.5 15.5 C6 9.5 12 6.5 17 8.5 C21 10 22.5 15 20 18.5 C18.2 21 14.5 21 13.2 18.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M16 29 C24 28.5 28.5 22 28 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg> About this place · Phoenix Sky Harbor</p><p>Phoenix Sky Harbor International Airport is the main airport for Phoenix, Arizona, and the starting point of the trip.</p><p class="history">The City of Phoenix bought Sky Harbor Airport on July 16, 1935. Terminal 3, where the family checked in, opened in 1979.</p></aside></article>
+<article class="entry">
+<div class="entry-head">
+<time datetime="2026-12-22T17:40:00-08:00">5:40 PM<span class="tz">PST</span></time>
+<h3>Los Angeles International Airport (LAX), Terminal 7 → Terminal B</h3></div>
+<div class="flow has-map wide-gallery"><div class="flow-text">
+<div class="entry-note family-note"><span class="note-label">From the family</span><p>Landed at LAX (early!). Heading to Terminal B (Tom Bradley) for Air New Zealand NZ 5 to Auckland at 8:00 PM PST.</p></div>
+<div class="gallery n6"><figure class="photo"><a href="assets/img/2026-12-22/03-flight-phx-lax-brent-teresa-sophia.jpg" data-lb data-caption="Brent, Teresa, and Sophia on flight PHX → LAX (exit row)"><img src="assets/img/2026-12-22/03-flight-phx-lax-brent-teresa-sophia-thumb.jpg" srcset="assets/img/2026-12-22/03-flight-phx-lax-brent-teresa-sophia-thumb.jpg 900w, assets/img/2026-12-22/03-flight-phx-lax-brent-teresa-sophia.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="675" alt="Brent, Teresa, and Sophia on flight PHX → LAX (exit row)" loading="lazy" decoding="async"></a><figcaption>Brent, Teresa, and Sophia on flight PHX → LAX (exit row)</figcaption></figure><figure class="photo"><a href="assets/img/2026-12-22/04-flight-phx-lax-brent-dylan.jpg" data-lb data-caption="Brent and Dylan on flight PHX → LAX"><img src="assets/img/2026-12-22/04-flight-phx-lax-brent-dylan-thumb.jpg" srcset="assets/img/2026-12-22/04-flight-phx-lax-brent-dylan-thumb.jpg 900w, assets/img/2026-12-22/04-flight-phx-lax-brent-dylan.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="675" alt="Brent and Dylan on flight PHX → LAX" loading="lazy" decoding="async"></a><figcaption>Brent and Dylan on flight PHX → LAX</figcaption></figure><figure class="photo"><a href="assets/img/2026-12-22/05-lax-connecting-flight-nz5-gate132.jpg" data-lb data-caption="Connecting flights screen: Auckland (AKL), NZ5, 8:00 PM, Gate 132, Terminal B, On Time"><img src="assets/img/2026-12-22/05-lax-connecting-flight-nz5-gate132-thumb.jpg" srcset="assets/img/2026-12-22/05-lax-connecting-flight-nz5-gate132-thumb.jpg 900w, assets/img/2026-12-22/05-lax-connecting-flight-nz5-gate132.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="675" alt="Connecting flights screen: Auckland (AKL), NZ5, 8:00 PM, Gate 132, Terminal B, On Time" loading="lazy" decoding="async"></a><figcaption>Connecting flights screen: Auckland (AKL), NZ5, 8:00 PM, Gate 132, Terminal B, On Time</figcaption></figure><figure class="photo"><a href="assets/img/2026-12-22/06-lax-gate132-teresa-boarding.jpg" data-lb data-caption="Teresa at LAX Gate 132 waiting to board Air New Zealand NZ 5 to Auckland"><img src="assets/img/2026-12-22/06-lax-gate132-teresa-boarding-thumb.jpg" srcset="assets/img/2026-12-22/06-lax-gate132-teresa-boarding-thumb.jpg 900w, assets/img/2026-12-22/06-lax-gate132-teresa-boarding.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="675" alt="Teresa at LAX Gate 132 waiting to board Air New Zealand NZ 5 to Auckland" loading="lazy" decoding="async"></a><figcaption>Teresa at LAX Gate 132 waiting to board Air New Zealand NZ 5 to Auckland</figcaption></figure><figure class="photo"><a href="assets/img/2026-12-22/07-lax-gate132-dylan-sophia-boarding.jpg" data-lb data-caption="Dylan and Sophia in the boarding line at LAX Terminal B Gate 132 (with Teresa behind them)"><img src="assets/img/2026-12-22/07-lax-gate132-dylan-sophia-boarding-thumb.jpg" srcset="assets/img/2026-12-22/07-lax-gate132-dylan-sophia-boarding-thumb.jpg 900w, assets/img/2026-12-22/07-lax-gate132-dylan-sophia-boarding.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="675" alt="Dylan and Sophia in the boarding line at LAX Terminal B Gate 132 (with Teresa behind them)" loading="lazy" decoding="async"></a><figcaption>Dylan and Sophia in the boarding line at LAX Terminal B Gate 132 (with Teresa behind them)</figcaption></figure><figure class="photo"><a href="assets/img/2026-12-22/08-lax-terminal-b-brent-selfie.jpg" data-lb data-caption="Brent selfie in LAX Terminal B (Santa Monica Brew Works / AMERICA!)"><img src="assets/img/2026-12-22/08-lax-terminal-b-brent-selfie-thumb.jpg" srcset="assets/img/2026-12-22/08-lax-terminal-b-brent-selfie-thumb.jpg 900w, assets/img/2026-12-22/08-lax-terminal-b-brent-selfie.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="675" alt="Brent selfie in LAX Terminal B (Santa Monica Brew Works / AMERICA!)" loading="lazy" decoding="async"></a><figcaption>Brent selfie in LAX Terminal B (Santa Monica Brew Works / AMERICA!)</figcaption></figure></div>
+</div>
+<figure class="map"><a href="assets/img/2026-12-22/02-lax-airport-map.jpg" data-lb data-caption="Map: Los Angeles International Airport (LAX), Terminal 7 → Terminal B"><img src="assets/img/2026-12-22/02-lax-airport-map.jpg" width="720" height="480" alt="Map snapshot showing Los Angeles International Airport (LAX), Terminal 7 → Terminal B" loading="lazy" decoding="async"></a><figcaption>Map: Los Angeles International Airport (LAX), Terminal 7 → Terminal B</figcaption></figure>
+</div>
+<aside class="about"><p class="about-label"><svg class="koru" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 29 C7 29 3 22 4.5 15.5 C6 9.5 12 6.5 17 8.5 C21 10 22.5 15 20 18.5 C18.2 21 14.5 21 13.2 18.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M16 29 C24 28.5 28.5 22 28 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg> About this place · Los Angeles (LAX)</p><p>Los Angeles International Airport (LAX) was the connection for the overnight flight to Auckland. Terminal B is the Tom Bradley International Terminal.</p><p class="history">The airport began operating on October 1, 1928, as Los Angeles Municipal Airport, originally known as Mines Field. The Tom Bradley International Terminal was dedicated on June 11, 1984.</p></aside></article>
+<article class="entry">
+<div class="entry-head">
+<time datetime="2026-12-22T20:31:00-08:00">8:31 PM<span class="tz">PST</span></time>
+<h3>Aboard Air New Zealand NZ 5, LAX to Auckland</h3></div>
+<div class="flow"><div class="flow-text">
+<div class="entry-note family-note"><span class="note-label">From the family</span><p>Champagne toast on board. Sophia: “free champagne bitches” (“Hahah”).</p></div>
+<div class="gallery n1"><figure class="photo"><a href="assets/img/2026-12-22/09-nz5-champagne-sophia-teresa.jpg" data-lb data-caption="Sophia and Teresa toasting with champagne on NZ 5"><img src="assets/img/2026-12-22/09-nz5-champagne-sophia-teresa-thumb.jpg" srcset="assets/img/2026-12-22/09-nz5-champagne-sophia-teresa-thumb.jpg 900w, assets/img/2026-12-22/09-nz5-champagne-sophia-teresa.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="675" alt="Sophia and Teresa toasting with champagne on NZ 5" loading="lazy" decoding="async"></a><figcaption>Sophia and Teresa toasting with champagne on NZ 5</figcaption></figure></div>
+</div>
+</div>
+<aside class="about"><p class="about-label"><svg class="koru" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 29 C7 29 3 22 4.5 15.5 C6 9.5 12 6.5 17 8.5 C21 10 22.5 15 20 18.5 C18.2 21 14.5 21 13.2 18.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M16 29 C24 28.5 28.5 22 28 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg> About this place · Air New Zealand</p><p>Air New Zealand is New Zealand&#x27;s national airline. Flight NZ 5 is the overnight service from Los Angeles to Auckland.</p><p class="history">The airline began as Tasman Empire Airways Limited (TEAL), set up in 1939 to link New Zealand and Australia; TEAL&#x27;s Auckland–Sydney flights started in April 1940 using flying boats. TEAL was renamed Air New Zealand on April 1, 1965.</p></aside></article>
+</div>
+<nav class="day-foot" aria-label="Day navigation">
+<a href="#top">↑ Top</a>
+<span class="spacer"></span>
+<a href="#day-2026-12-24" rel="next">24 Dec →</a>
+</nav></section><p class="dateline-note">23 December was skipped crossing the International Date Line on the overnight flight from Los Angeles to Auckland.</p><section class="day" id="day-2026-12-24" data-country="nz">
+<header class="day-head">
+<div class="dateblock"><span class="dow">Thu</span><span class="dnum">24</span><span class="mon">Dec 2026</span></div>
+<div><p class="day-kicker">Day 3 · Thursday, 24 December 2026</p><h2>Kia ora, New Zealand: Auckland → Rotorua</h2></div>
+<ul class="day-places"><li>Auckland</li><li>Flight to Rotorua</li></ul>
+<p class="day-meta">3 log entries · 9 photos · times are local</p>
+</header>
+<div class="log">
+<article class="entry">
+<div class="entry-head">
+<time datetime="2026-12-24T05:58:00+13:00">5:58 AM<span class="tz">NZDT</span></time>
+<h3>Auckland Airport (AKL), International Terminal</h3></div>
+<div class="flow has-map"><div class="flow-text">
+<div class="entry-note family-note"><span class="note-label">From the family</span><p>Landed in Auckland on Air New Zealand NZ 5 from LAX. Next: NZ 5151 to Rotorua at 8:45 AM from the Domestic Terminal.</p></div>
+<div class="gallery n1"><figure class="photo"><a href="assets/img/2026-12-24/01-akl-arrival.jpg" data-lb data-caption="Sunrise over New Zealand from the window of NZ 5 on approach to Auckland"><img src="assets/img/2026-12-24/01-akl-arrival-thumb.jpg" srcset="assets/img/2026-12-24/01-akl-arrival-thumb.jpg 900w, assets/img/2026-12-24/01-akl-arrival.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="506" alt="Sunrise over New Zealand from the window of NZ 5 on approach to Auckland" loading="lazy" decoding="async"></a><figcaption>Sunrise over New Zealand from the window of NZ 5 on approach to Auckland</figcaption></figure></div>
+</div>
+<figure class="map"><a href="assets/img/2026-12-24/01-akl-airport-map.jpg" data-lb data-caption="Map: Auckland Airport (AKL), International Terminal"><img src="assets/img/2026-12-24/01-akl-airport-map.jpg" width="720" height="480" alt="Map snapshot showing Auckland Airport (AKL), International Terminal" loading="lazy" decoding="async"></a><figcaption>Map: Auckland Airport (AKL), International Terminal</figcaption></figure>
+</div>
+<aside class="about"><p class="about-label"><svg class="koru" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 29 C7 29 3 22 4.5 15.5 C6 9.5 12 6.5 17 8.5 C21 10 22.5 15 20 18.5 C18.2 21 14.5 21 13.2 18.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M16 29 C24 28.5 28.5 22 28 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg> About this place · Auckland · Tāmaki Makaurau</p><p>Auckland is New Zealand&#x27;s largest city, set on an isthmus between the Waitematā Harbour and the Manukau Harbour. Its airport is on the shore of the Manukau Harbour at Māngere.</p><p class="history">Auckland&#x27;s Māori name, Tāmaki-makau-rau, is often translated as “Tāmaki of a hundred lovers,” a reference to the appeal of the isthmus&#x27;s waterways and fertile soil. Auckland was New Zealand&#x27;s capital from 1841 until 1865, when Wellington became the capital. Auckland Airport opened on January 29, 1966.</p></aside></article>
+<article class="entry">
+<div class="entry-head">
+<time datetime="2026-12-24T07:39:00+13:00">7:39 AM<span class="tz">NZDT</span></time>
+<h3>Auckland Airport (AKL), Domestic Terminal</h3></div>
+<div class="flow wide-gallery"><div class="flow-text">
+<div class="entry-note family-note"><span class="note-label">From the family</span><p>“Dylan and Sophia wait for our flight in Auckland to Rotorua.” Waiting for NZ 5151, departing 8:45 AM NZDT.</p></div>
+<div class="gallery n5"><figure class="photo"><a href="assets/img/2026-12-24/02-akl-dylan-sophia-waiting.jpg" data-lb data-caption="Dylan and Sophia at a café in Auckland Airport while waiting for NZ 5151 to Rotorua"><img src="assets/img/2026-12-24/02-akl-dylan-sophia-waiting-thumb.jpg" srcset="assets/img/2026-12-24/02-akl-dylan-sophia-waiting-thumb.jpg 900w, assets/img/2026-12-24/02-akl-dylan-sophia-waiting.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="506" alt="Dylan and Sophia at a café in Auckland Airport while waiting for NZ 5151 to Rotorua" loading="lazy" decoding="async"></a><figcaption>Dylan and Sophia at a café in Auckland Airport while waiting for NZ 5151 to Rotorua</figcaption></figure><figure class="photo"><a href="assets/img/2026-12-24/03-akl-teresa-cafe.jpg" data-lb data-caption="Teresa in the café at Auckland Airport while waiting for NZ 5151 to Rotorua"><img src="assets/img/2026-12-24/03-akl-teresa-cafe-thumb.jpg" srcset="assets/img/2026-12-24/03-akl-teresa-cafe-thumb.jpg 900w, assets/img/2026-12-24/03-akl-teresa-cafe.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="675" alt="Teresa in the café at Auckland Airport while waiting for NZ 5151 to Rotorua" loading="lazy" decoding="async"></a><figcaption>Teresa in the café at Auckland Airport while waiting for NZ 5151 to Rotorua</figcaption></figure><figure class="photo"><a href="assets/img/2026-12-24/04-akl-cafe-brent-sophia.jpg" data-lb data-caption="Brent and Sophia selfie at the Little Gypsy café, Auckland Airport"><img src="assets/img/2026-12-24/04-akl-cafe-brent-sophia-thumb.jpg" srcset="assets/img/2026-12-24/04-akl-cafe-brent-sophia-thumb.jpg 900w, assets/img/2026-12-24/04-akl-cafe-brent-sophia.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="675" alt="Brent and Sophia selfie at the Little Gypsy café, Auckland Airport" loading="lazy" decoding="async"></a><figcaption>Brent and Sophia selfie at the Little Gypsy café, Auckland Airport</figcaption></figure><figure class="photo"><a href="assets/img/2026-12-24/05-akl-cafe-brent-teresa-dylan.jpg" data-lb data-caption="Brent selfie with Teresa and Dylan at the café, Auckland Airport"><img src="assets/img/2026-12-24/05-akl-cafe-brent-teresa-dylan-thumb.jpg" srcset="assets/img/2026-12-24/05-akl-cafe-brent-teresa-dylan-thumb.jpg 900w, assets/img/2026-12-24/05-akl-cafe-brent-teresa-dylan.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="675" alt="Brent selfie with Teresa and Dylan at the café, Auckland Airport" loading="lazy" decoding="async"></a><figcaption>Brent selfie with Teresa and Dylan at the café, Auckland Airport</figcaption></figure><figure class="photo"><a href="assets/img/2026-12-24/06-akl-cafe-brent-dylan-sophia.jpg" data-lb data-caption="Brent selfie with Dylan and Sophia at the Tuatara bar, Auckland Airport"><img src="assets/img/2026-12-24/06-akl-cafe-brent-dylan-sophia-thumb.jpg" srcset="assets/img/2026-12-24/06-akl-cafe-brent-dylan-sophia-thumb.jpg 900w, assets/img/2026-12-24/06-akl-cafe-brent-dylan-sophia.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="675" alt="Brent selfie with Dylan and Sophia at the Tuatara bar, Auckland Airport" loading="lazy" decoding="async"></a><figcaption>Brent selfie with Dylan and Sophia at the Tuatara bar, Auckland Airport</figcaption></figure></div>
+</div>
+</div>
+</article>
+<article class="entry">
+<div class="entry-head">
+<time datetime="2026-12-24T08:35:00+13:00">8:35 AM<span class="tz">NZDT</span></time>
+<h3>Aboard the flight from Auckland to Rotorua (NZ 5151)</h3></div>
+<div class="flow"><div class="flow-text">
+<div class="entry-note family-note"><span class="note-label">From the family</span><p>“On our way rotorura”</p></div>
+<div class="gallery n3"><figure class="photo"><a href="assets/img/2026-12-24/07-flight-to-rotorua-brent-sophia-dylan.jpg" data-lb data-caption="Brent selfie on the plane to Rotorua, with Sophia and Dylan in the seats behind"><img src="assets/img/2026-12-24/07-flight-to-rotorua-brent-sophia-dylan-thumb.jpg" srcset="assets/img/2026-12-24/07-flight-to-rotorua-brent-sophia-dylan-thumb.jpg 900w, assets/img/2026-12-24/07-flight-to-rotorua-brent-sophia-dylan.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="675" alt="Brent selfie on the plane to Rotorua, with Sophia and Dylan in the seats behind" loading="lazy" decoding="async"></a><figcaption>Brent selfie on the plane to Rotorua, with Sophia and Dylan in the seats behind</figcaption></figure><figure class="photo"><a href="assets/img/2026-12-24/08-flight-to-rotorua-brent-sophia-dylan.jpg" data-lb data-caption="Brent selfie on the plane to Rotorua, with Sophia and Dylan smiling in the row behind"><img src="assets/img/2026-12-24/08-flight-to-rotorua-brent-sophia-dylan-thumb.jpg" srcset="assets/img/2026-12-24/08-flight-to-rotorua-brent-sophia-dylan-thumb.jpg 900w, assets/img/2026-12-24/08-flight-to-rotorua-brent-sophia-dylan.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="675" alt="Brent selfie on the plane to Rotorua, with Sophia and Dylan smiling in the row behind" loading="lazy" decoding="async"></a><figcaption>Brent selfie on the plane to Rotorua, with Sophia and Dylan smiling in the row behind</figcaption></figure><figure class="photo"><a href="assets/img/2026-12-24/09-flight-to-rotorua-teresa-brent.jpg" data-lb data-caption="Teresa and Brent selfie on the plane to Rotorua"><img src="assets/img/2026-12-24/09-flight-to-rotorua-teresa-brent-thumb.jpg" srcset="assets/img/2026-12-24/09-flight-to-rotorua-teresa-brent-thumb.jpg 900w, assets/img/2026-12-24/09-flight-to-rotorua-teresa-brent.jpg 1800w" sizes="(min-width: 700px) 360px, 46vw" width="900" height="675" alt="Teresa and Brent selfie on the plane to Rotorua" loading="lazy" decoding="async"></a><figcaption>Teresa and Brent selfie on the plane to Rotorua</figcaption></figure></div>
+</div>
+</div>
+<aside class="about"><p class="about-label"><svg class="koru" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 29 C7 29 3 22 4.5 15.5 C6 9.5 12 6.5 17 8.5 C21 10 22.5 15 20 18.5 C18.2 21 14.5 21 13.2 18.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M16 29 C24 28.5 28.5 22 28 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg> About this place · Rotorua</p><p>Rotorua is a town on the southern shore of Lake Rotorua in New Zealand&#x27;s volcanic plateau, known for geothermal activity such as hot springs and steam.</p><p class="history">The lakes around Rotorua were settled by people who trace their ancestry to the Te Arawa canoe. In 1881, after an agreement with Ngāti Whakaue, the government laid out the town of Rotorua between the settlements of Ōhinemutu and Whakarewarewa. It grew as a spa town, and the railway from Auckland reached Rotorua in 1894.</p></aside></article>
+</div>
+<nav class="day-foot" aria-label="Day navigation">
+<a href="#day-2026-12-22" rel="prev">← 22 Dec</a>
+<span class="spacer"></span>
+</nav></section>
+
+  <div class="coming"><svg class="koru" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 29 C7 29 3 22 4.5 15.5 C6 9.5 12 6.5 17 8.5 C21 10 22.5 15 20 18.5 C18.2 21 14.5 21 13.2 18.6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M16 29 C24 28.5 28.5 22 28 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg><p>Next up: arriving in Rotorua. More days will be added as the trip continues.</p></div>
+</main>
+
+<footer class="site">
+  <svg class="fern" viewBox="0 0 40 64" aria-hidden="true" focusable="false"><path d="M20 62 C20 44 19 26 22 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><g fill="currentColor"><path d="M20 52 C12 52 6 48 3 42 C10 42 17 46 20 52Z"/><path d="M20 52 C28 51 34 47 37 41 C30 41 23 46 20 52Z"/><path d="M20 43 C12 43 6 39 3 33 C10 33 17 37 20 43Z"/><path d="M20 43 C28 42 34 38 37 32 C30 32 23 37 20 43Z"/><path d="M20.5 34 C13 34 7 30 4.5 24 C11 24 18 28 20.5 34Z"/><path d="M20.5 34 C28 33 34 29 36.5 23 C30 23 23 28 20.5 34Z"/><path d="M21 25 C14 25 9 21 7 16 C13 16 19 19 21 25Z"/><path d="M21 25 C28 24 33 20 35 15 C29 15 23 19 21 25Z"/><path d="M21.5 16 C16 16 12 13 10.5 8.5 C15 8.5 20 11 21.5 16Z"/><path d="M21.5 16 C27 15 31 12 32.5 7.5 C27.5 7.5 23 11 21.5 16Z"/><path d="M22 8 C22 5 22.5 3 23.5 1.5 C24.5 3.5 24 6 22 8Z"/></g></svg>
+  <p class="fname">Brent, Teresa, Dylan &amp; Sophia</p>
+  <p>New Zealand &amp; Australia · 22 December 2026 – 26 January 2027</p>
+  <small>Map snapshots © OpenStreetMap contributors</small>
+</footer>
+
+<button class="to-top" type="button" aria-label="Back to top">↑</button>
+
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+  <button class="lb-close" type="button" aria-label="Close">×</button>
+  <button class="lb-prev" type="button" aria-label="Previous photo">‹</button>
+  <button class="lb-next" type="button" aria-label="Next photo">›</button>
+  <div class="lb-stage"><img alt=""></div>
+  <div class="lb-bar"><p class="lb-cap"></p><span class="lb-count"></span></div>
+</div>
+
+<script src="assets/site.js"></script>
 </body>
 </html>
