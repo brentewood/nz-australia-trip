@@ -40,3 +40,5 @@ python3 -m http.server 8000
 ```
 
 Then open http://localhost:8000/. Paths are relative, so the same files also work under the `/nz-australia-trip/` GitHub Pages subpath.
+
+Pages rebuild requested 24 December 2026.
