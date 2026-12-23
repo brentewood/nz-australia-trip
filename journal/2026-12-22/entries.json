@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-22",
+  "day_title": "Day 1 \u2014 Travel Day: Phoenix \u2192 Los Angeles \u2192 Auckland",
+  "entries": [
+    {
+      "id": "2026-12-22-01",
+      "timestamp_local": "2026-12-22T15:06:45-07:00",
+      "timezone": "America/Phoenix",
+      "location_name": "Phoenix Sky Harbor International Airport (PHX), Terminal 3",
+      "latitude": 33.435597,
+      "longitude": -112.009292,
+      "altitude_m": 338.25,
+      "location_source": "photo_exif_gps",
+      "note": "At the airport. Departing PHX on NZ 9722 to LAX, then NZ 5 to Auckland.",
+      "photos": [
+        {
+          "original": "photos/01-phx-airport.dng",
+          "jpeg": "photos/01-phx-airport.jpg",
+          "taken": "2026-12-22T15:06:45-07:00",
+          "camera": "Apple iPhone 15 Pro Max"
+        },
+        {
+          "original": "photos/02-phx-airport.dng",
+          "jpeg": "photos/02-phx-airport.jpg",
+          "taken": "2026-12-22T15:06:50-07:00",
+          "camera": "Apple iPhone 15 Pro Max"
+        }
+      ],
+      "map_snapshot": "maps/01-phx-airport-map.png"
+    },
+    {
+      "id": "2026-12-22-02",
+      "timestamp_local": "2026-12-22T17:40:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "location_name": "Los Angeles International Airport (LAX), Terminal 7 -> Terminal B",
+      "latitude": 33.9434,
+      "longitude": -118.4081,
+      "location_source": "user_checkin_itinerary",
+      "note": "Landed at LAX (early!). Heading to Terminal B (Tom Bradley) for Air New Zealand NZ 5 to Auckland at 8:00 PM PST.",
+      "photos": [
+        {
+          "jpeg": "photos/03-flight-phx-lax-brent-teresa-sophia.jpg",
+          "caption": "Brent, Teresa, and Sophia on flight PHX -> LAX (exit row)",
+          "taken": "2026-12-22",
+          "size": [
+            2048,
+            1536
+          ]
+        },
+        {
+          "jpeg": "photos/04-flight-phx-lax-brent-dylan.jpg",
+          "caption": "Brent and Dylan on flight PHX -> LAX",
+          "taken": "2026-12-22",
+          "size": [
+            2048,
+            1536
+          ]
+        },
+        {
+          "jpeg": "photos/05-lax-connecting-flight-nz5-gate132.jpg",
+          "caption": "Connecting flights screen: Auckland (AKL), NZ5, 8:00 PM, Gate 132, Terminal B, On Time",
+          "taken": "2026-12-22",
+          "size": [
+            2048,
+            1536
+          ]
+        },
+        {
+          "jpeg": "photos/06-lax-gate132-teresa-boarding.jpg",
+          "caption": "Teresa at LAX Gate 132 waiting to board Air New Zealand NZ 5 to Auckland",
+          "taken": "2026-12-22",
+          "size": [
+            2048,
+            1536
+          ]
+        },
+        {
+          "jpeg": "photos/07-lax-gate132-dylan-sophia-boarding.jpg",
+          "caption": "Dylan and Sophia in the boarding line at LAX Terminal B Gate 132 (with Teresa behind them)",
+          "taken": "2026-12-22",
+          "size": [
+            2048,
+            1536
+          ]
+        },
+        {
+          "jpeg": "photos/08-lax-terminal-b-brent-selfie.jpg",
+          "caption": "Brent selfie in LAX Terminal B (Santa Monica Brew Works / AMERICA!)",
+          "taken": "2026-12-22",
+          "size": [
+            2048,
+            1536
+          ]
+        }
+      ],
+      "map_snapshot": "maps/02-lax-airport-map.png",
+      "gate": "132",
+      "terminal": "B"
+    },
+    {
+      "id": "2026-12-22-03",
+      "timestamp_local": "2026-12-22T20:31:00-08:00",
+      "timezone": "America/Los_Angeles",
+      "location_name": "Aboard Air New Zealand NZ 5, LAX to Auckland",
+      "location_source": "user_note",
+      "note": "Champagne toast on board. Sophia: \"free champagne bitches\" (Brent: \"Hahah\").",
+      "photos": [
+        {
+          "png": "photos/09-nz5-champagne-sophia-teresa.png",
+          "jpeg": "photos/09-nz5-champagne-sophia-teresa.jpg",
+          "caption": "Sophia and Teresa toasting with champagne on NZ 5",
+          "size": [
+            4032,
+            3024
+          ]
+        }
+      ]
+    }
+  ]
+}

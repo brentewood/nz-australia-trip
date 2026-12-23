@@ -1,0 +1,21 @@
+{
+  "title": "The Wood Family",
+  "subtitle": "New Zealand & Australia",
+  "family": "Brent, Teresa, Dylan & Sophia",
+  "start_date": "2026-12-22",
+  "end_date": "2027-01-26",
+  "hero_kicker": "A family travel journal",
+  "intro": "Brent, Teresa, Dylan, and Sophia are traveling from Phoenix to New Zealand and Australia. This journal is updated as the trip unfolds: each day brings notes, photographs, and the places they have been.",
+  "date_line_note": "There is no 23 December entry. Overnight on the flight from Los Angeles to Auckland, the family crossed the International Date Line and skipped that calendar day.",
+  "route_ahead": [
+    { "when": "24–27 Dec", "place": "Rotorua", "detail": "Lakes, geothermal country, and a few days on the North Island." },
+    { "when": "28–29 Dec", "place": "Dunedin", "detail": "South Island arrival and the Otago Peninsula." },
+    { "when": "30 Dec–2 Jan", "place": "Queenstown", "detail": "Alpine town days, including Milford Sound and New Year." },
+    { "when": "3–5 Jan", "place": "Aoraki / Mount Cook", "detail": "Mackenzie Country and the national park." },
+    { "when": "6–7 Jan", "place": "Christchurch", "detail": "Garden city pause before the family splits for a few days." },
+    { "when": "8–10 Jan", "place": "Nelson & Abel Tasman", "detail": "Teresa and Brent continue north; Dylan and Sophia head home." },
+    { "when": "11–14 Jan", "place": "Sydney", "detail": "Harbour city days for Teresa and Brent." },
+    { "when": "15–19 Jan", "place": "Adelaide Hills & Kangaroo Island", "detail": "South Australia, then the island." },
+    { "when": "20–26 Jan", "place": "Melbourne, then home", "detail": "Last Australian stop, then the flight back to Phoenix." }
+  ]
+}

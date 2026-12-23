@@ -1,0 +1,282 @@
+{
+  "trip": {
+    "title": "The Wood Family",
+    "subtitle": "New Zealand & Australia",
+    "family": "Brent, Teresa, Dylan & Sophia",
+    "start_date": "2026-12-22",
+    "end_date": "2027-01-26",
+    "hero_kicker": "A family travel journal",
+    "intro": "Brent, Teresa, Dylan, and Sophia are traveling from Phoenix to New Zealand and Australia. This journal is updated as the trip unfolds: each day brings notes, photographs, and the places they have been.",
+    "date_line_note": "There is no 23 December entry. Overnight on the flight from Los Angeles to Auckland, the family crossed the International Date Line and skipped that calendar day.",
+    "route_ahead": [
+      {
+        "when": "24–27 Dec",
+        "place": "Rotorua",
+        "detail": "Lakes, geothermal country, and a few days on the North Island."
+      },
+      {
+        "when": "28–29 Dec",
+        "place": "Dunedin",
+        "detail": "South Island arrival and the Otago Peninsula."
+      },
+      {
+        "when": "30 Dec–2 Jan",
+        "place": "Queenstown",
+        "detail": "Alpine town days, including Milford Sound and New Year."
+      },
+      {
+        "when": "3–5 Jan",
+        "place": "Aoraki / Mount Cook",
+        "detail": "Mackenzie Country and the national park."
+      },
+      {
+        "when": "6–7 Jan",
+        "place": "Christchurch",
+        "detail": "Garden city pause before the family splits for a few days."
+      },
+      {
+        "when": "8–10 Jan",
+        "place": "Nelson & Abel Tasman",
+        "detail": "Teresa and Brent continue north; Dylan and Sophia head home."
+      },
+      {
+        "when": "11–14 Jan",
+        "place": "Sydney",
+        "detail": "Harbour city days for Teresa and Brent."
+      },
+      {
+        "when": "15–19 Jan",
+        "place": "Adelaide Hills & Kangaroo Island",
+        "detail": "South Australia, then the island."
+      },
+      {
+        "when": "20–26 Jan",
+        "place": "Melbourne, then home",
+        "detail": "Last Australian stop, then the flight back to Phoenix."
+      }
+    ]
+  },
+  "days": [
+    {
+      "date": "2026-12-22",
+      "heading": "Tuesday, 22 December 2026",
+      "short_date": "22 Dec",
+      "title": "Day 1 — Travel Day: Phoenix → Los Angeles → Auckland",
+      "places": [
+        "Phoenix Sky Harbor International Airport (PHX), Terminal 3",
+        "Los Angeles International Airport (LAX), Terminal 7 -> Terminal B",
+        "Aboard Air New Zealand NZ 5, LAX to Auckland"
+      ],
+      "photo_count": 9,
+      "entries": [
+        {
+          "id": "2026-12-22-01",
+          "time": "3:06 PM MST",
+          "timestamp_local": "2026-12-22T15:06:45-07:00",
+          "timezone": "America/Phoenix",
+          "location_name": "Phoenix Sky Harbor International Airport (PHX), Terminal 3",
+          "latitude": 33.435597,
+          "longitude": -112.009292,
+          "note": "At the airport. Departing PHX on NZ 9722 to LAX, then NZ 5 to Auckland.",
+          "photos": [
+            {
+              "src": "media/2026-12-22/photos/01-phx-airport.jpg",
+              "thumb": "media/2026-12-22/thumbs/01-phx-airport.jpg",
+              "caption": "",
+              "alt": "Phoenix Sky Harbor International Airport (PHX), Terminal 3"
+            },
+            {
+              "src": "media/2026-12-22/photos/02-phx-airport.jpg",
+              "thumb": "media/2026-12-22/thumbs/02-phx-airport.jpg",
+              "caption": "",
+              "alt": "Phoenix Sky Harbor International Airport (PHX), Terminal 3"
+            }
+          ],
+          "map": {
+            "src": "media/2026-12-22/maps/01-phx-airport-map.jpg",
+            "alt": "Map snapshot: Phoenix Sky Harbor International Airport (PHX), Terminal 3"
+          }
+        },
+        {
+          "id": "2026-12-22-02",
+          "time": "5:40 PM PT",
+          "timestamp_local": "2026-12-22T17:40:00-08:00",
+          "timezone": "America/Los_Angeles",
+          "location_name": "Los Angeles International Airport (LAX), Terminal 7 -> Terminal B",
+          "latitude": 33.9434,
+          "longitude": -118.4081,
+          "note": "Landed at LAX (early!). Heading to Terminal B (Tom Bradley) for Air New Zealand NZ 5 to Auckland at 8:00 PM PST.",
+          "photos": [
+            {
+              "src": "media/2026-12-22/photos/03-flight-phx-lax-brent-teresa-sophia.jpg",
+              "thumb": "media/2026-12-22/thumbs/03-flight-phx-lax-brent-teresa-sophia.jpg",
+              "caption": "Brent, Teresa, and Sophia on flight PHX -> LAX (exit row)",
+              "alt": "Brent, Teresa, and Sophia on flight PHX -> LAX (exit row)"
+            },
+            {
+              "src": "media/2026-12-22/photos/04-flight-phx-lax-brent-dylan.jpg",
+              "thumb": "media/2026-12-22/thumbs/04-flight-phx-lax-brent-dylan.jpg",
+              "caption": "Brent and Dylan on flight PHX -> LAX",
+              "alt": "Brent and Dylan on flight PHX -> LAX"
+            },
+            {
+              "src": "media/2026-12-22/photos/05-lax-connecting-flight-nz5-gate132.jpg",
+              "thumb": "media/2026-12-22/thumbs/05-lax-connecting-flight-nz5-gate132.jpg",
+              "caption": "Connecting flights screen: Auckland (AKL), NZ5, 8:00 PM, Gate 132, Terminal B, On Time",
+              "alt": "Connecting flights screen: Auckland (AKL), NZ5, 8:00 PM, Gate 132, Terminal B, On Time"
+            },
+            {
+              "src": "media/2026-12-22/photos/06-lax-gate132-teresa-boarding.jpg",
+              "thumb": "media/2026-12-22/thumbs/06-lax-gate132-teresa-boarding.jpg",
+              "caption": "Teresa at LAX Gate 132 waiting to board Air New Zealand NZ 5 to Auckland",
+              "alt": "Teresa at LAX Gate 132 waiting to board Air New Zealand NZ 5 to Auckland"
+            },
+            {
+              "src": "media/2026-12-22/photos/07-lax-gate132-dylan-sophia-boarding.jpg",
+              "thumb": "media/2026-12-22/thumbs/07-lax-gate132-dylan-sophia-boarding.jpg",
+              "caption": "Dylan and Sophia in the boarding line at LAX Terminal B Gate 132 (with Teresa behind them)",
+              "alt": "Dylan and Sophia in the boarding line at LAX Terminal B Gate 132 (with Teresa behind them)"
+            },
+            {
+              "src": "media/2026-12-22/photos/08-lax-terminal-b-brent-selfie.jpg",
+              "thumb": "media/2026-12-22/thumbs/08-lax-terminal-b-brent-selfie.jpg",
+              "caption": "Brent selfie in LAX Terminal B (Santa Monica Brew Works / AMERICA!)",
+              "alt": "Brent selfie in LAX Terminal B (Santa Monica Brew Works / AMERICA!)"
+            }
+          ],
+          "map": {
+            "src": "media/2026-12-22/maps/02-lax-airport-map.jpg",
+            "alt": "Map snapshot: Los Angeles International Airport (LAX), Terminal 7 -> Terminal B"
+          }
+        },
+        {
+          "id": "2026-12-22-03",
+          "time": "8:31 PM PT",
+          "timestamp_local": "2026-12-22T20:31:00-08:00",
+          "timezone": "America/Los_Angeles",
+          "location_name": "Aboard Air New Zealand NZ 5, LAX to Auckland",
+          "latitude": null,
+          "longitude": null,
+          "note": "Champagne toast on board. Sophia: \"free champagne bitches\" (Brent: \"Hahah\").",
+          "photos": [
+            {
+              "src": "media/2026-12-22/photos/09-nz5-champagne-sophia-teresa.jpg",
+              "thumb": "media/2026-12-22/thumbs/09-nz5-champagne-sophia-teresa.jpg",
+              "caption": "Sophia and Teresa toasting with champagne on NZ 5",
+              "alt": "Sophia and Teresa toasting with champagne on NZ 5"
+            }
+          ],
+          "map": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "heading": "Thursday, 24 December 2026",
+      "short_date": "24 Dec",
+      "title": "Day 2 — Auckland arrival, then on toward Rotorua",
+      "places": [
+        "Auckland Airport (AKL), International Terminal",
+        "Auckland Airport (AKL), Domestic Terminal"
+      ],
+      "photo_count": 6,
+      "entries": [
+        {
+          "id": "2026-12-24-01",
+          "time": "5:58 AM NZDT",
+          "timestamp_local": "2026-12-24T05:58:00+13:00",
+          "timezone": "Pacific/Auckland",
+          "location_name": "Auckland Airport (AKL), International Terminal",
+          "latitude": -37.0048,
+          "longitude": 174.785,
+          "note": "Landed in Auckland on Air New Zealand NZ 5 from LAX. Next: NZ 5151 to Rotorua at 8:45 AM from the Domestic Terminal.",
+          "photos": [
+            {
+              "src": "media/2026-12-24/photos/01-akl-arrival.jpg",
+              "thumb": "media/2026-12-24/thumbs/01-akl-arrival.jpg",
+              "caption": "Sunrise over New Zealand from the window of NZ 5 on approach to Auckland",
+              "alt": "Sunrise over New Zealand from the window of NZ 5 on approach to Auckland"
+            }
+          ],
+          "map": {
+            "src": "media/2026-12-24/maps/01-akl-airport-map.jpg",
+            "alt": "Map snapshot: Auckland Airport (AKL), International Terminal"
+          }
+        },
+        {
+          "id": "2026-12-24-02",
+          "time": "7:39 AM NZDT",
+          "timestamp_local": "2026-12-24T07:39:00+13:00",
+          "timezone": "Pacific/Auckland",
+          "location_name": "Auckland Airport (AKL), Domestic Terminal",
+          "latitude": -37.006081,
+          "longitude": 174.792267,
+          "note": "Brent: \"Dylan and Sophia wait for our flight in Auckland to Rotorua.\" Waiting for NZ 5151, departing 8:45 AM NZDT.",
+          "photos": [
+            {
+              "src": "media/2026-12-24/photos/02-akl-dylan-sophia-waiting.jpg",
+              "thumb": "media/2026-12-24/thumbs/02-akl-dylan-sophia-waiting.jpg",
+              "caption": "Dylan and Sophia at a café in Auckland Airport while waiting for NZ 5151 to Rotorua",
+              "alt": "Dylan and Sophia at a café in Auckland Airport while waiting for NZ 5151 to Rotorua"
+            },
+            {
+              "src": "media/2026-12-24/photos/03-akl-teresa-cafe.jpg",
+              "thumb": "media/2026-12-24/thumbs/03-akl-teresa-cafe.jpg",
+              "caption": "Teresa in the café at Auckland Airport while waiting for NZ 5151 to Rotorua",
+              "alt": "Teresa in the café at Auckland Airport while waiting for NZ 5151 to Rotorua"
+            },
+            {
+              "src": "media/2026-12-24/photos/04-akl-cafe-brent-sophia.jpg",
+              "thumb": "media/2026-12-24/thumbs/04-akl-cafe-brent-sophia.jpg",
+              "caption": "Brent and Sophia selfie at the Little Gypsy café, Auckland Airport",
+              "alt": "Brent and Sophia selfie at the Little Gypsy café, Auckland Airport"
+            },
+            {
+              "src": "media/2026-12-24/photos/05-akl-cafe-brent-teresa-dylan.jpg",
+              "thumb": "media/2026-12-24/thumbs/05-akl-cafe-brent-teresa-dylan.jpg",
+              "caption": "Brent selfie with Teresa and Dylan at the café, Auckland Airport",
+              "alt": "Brent selfie with Teresa and Dylan at the café, Auckland Airport"
+            },
+            {
+              "src": "media/2026-12-24/photos/06-akl-cafe-brent-dylan-sophia.jpg",
+              "thumb": "media/2026-12-24/thumbs/06-akl-cafe-brent-dylan-sophia.jpg",
+              "caption": "Brent selfie with Dylan and Sophia at the Tuatara bar, Auckland Airport",
+              "alt": "Brent selfie with Dylan and Sophia at the Tuatara bar, Auckland Airport"
+            }
+          ],
+          "map": null
+        }
+      ]
+    }
+  ],
+  "route": [
+    {
+      "lat": 33.435597,
+      "lon": -112.009292,
+      "label": "Phoenix Sky Harbor International Airport (PHX), Terminal 3",
+      "date": "2026-12-22",
+      "time": "3:06 PM MST"
+    },
+    {
+      "lat": 33.9434,
+      "lon": -118.4081,
+      "label": "Los Angeles International Airport (LAX), Terminal 7 -> Terminal B",
+      "date": "2026-12-22",
+      "time": "5:40 PM PT"
+    },
+    {
+      "lat": -37.0048,
+      "lon": 174.785,
+      "label": "Auckland Airport (AKL), International Terminal",
+      "date": "2026-12-24",
+      "time": "5:58 AM NZDT"
+    },
+    {
+      "lat": -37.006081,
+      "lon": 174.792267,
+      "label": "Auckland Airport (AKL), Domestic Terminal",
+      "date": "2026-12-24",
+      "time": "7:39 AM NZDT"
+    }
+  ]
+}

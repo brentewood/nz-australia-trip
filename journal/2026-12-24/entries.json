@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-24",
+  "day_title": "Day 2 — Auckland arrival, then on toward Rotorua",
+  "entries": [
+    {
+      "id": "2026-12-24-01",
+      "timestamp_local": "2026-12-24T05:58:00+13:00",
+      "timezone": "Pacific/Auckland",
+      "location_name": "Auckland Airport (AKL), International Terminal",
+      "latitude": -37.0048,
+      "longitude": 174.785,
+      "location_source": "user_checkin_itinerary (photo had no GPS)",
+      "note": "Landed in Auckland on Air New Zealand NZ 5 from LAX. Next: NZ 5151 to Rotorua at 8:45 AM from the Domestic Terminal.",
+      "photos": [
+        {
+          "dng": "photos/01-akl-arrival.dng",
+          "jpeg": "photos/01-akl-arrival.jpg",
+          "caption": "Sunrise over New Zealand from the window of NZ 5 on approach to Auckland",
+          "taken": "2026-12-24T05:49:49+13:00",
+          "size": [
+            4032,
+            2268
+          ]
+        }
+      ],
+      "map_snapshot": "maps/01-akl-airport-map.png"
+    },
+    {
+      "id": "2026-12-24-02",
+      "timestamp_local": "2026-12-24T07:39:00+13:00",
+      "timezone": "Pacific/Auckland",
+      "location_name": "Auckland Airport (AKL), Domestic Terminal",
+      "location_source": "photo_exif_gps",
+      "note": "Brent: \"Dylan and Sophia wait for our flight in Auckland to Rotorua.\" Waiting for NZ 5151, departing 8:45 AM NZDT.",
+      "photos": [
+        {
+          "jpeg": "photos/02-akl-dylan-sophia-waiting.jpg",
+          "caption": "Dylan and Sophia at a caf\u00e9 in Auckland Airport while waiting for NZ 5151 to Rotorua",
+          "taken": "2026:12:24 07:38:46",
+          "size": [
+            8064,
+            4536
+          ]
+        },
+        {
+          "jpeg": "photos/03-akl-teresa-cafe.jpg",
+          "caption": "Teresa in the caf\u00e9 at Auckland Airport while waiting for NZ 5151 to Rotorua",
+          "taken": "None",
+          "size": [
+            2048,
+            1536
+          ]
+        },
+        {
+          "jpeg": "photos/04-akl-cafe-brent-sophia.jpg",
+          "caption": "Brent and Sophia selfie at the Little Gypsy caf\u00e9, Auckland Airport",
+          "taken": "None",
+          "size": [
+            2048,
+            1536
+          ]
+        },
+        {
+          "jpeg": "photos/05-akl-cafe-brent-teresa-dylan.jpg",
+          "caption": "Brent selfie with Teresa and Dylan at the caf\u00e9, Auckland Airport",
+          "taken": "None",
+          "size": [
+            2048,
+            1536
+          ]
+        },
+        {
+          "jpeg": "photos/06-akl-cafe-brent-dylan-sophia.jpg",
+          "caption": "Brent selfie with Dylan and Sophia at the Tuatara bar, Auckland Airport",
+          "taken": "None",
+          "size": [
+            2048,
+            1536
+          ]
+        }
+      ],
+      "latitude": -37.006081,
+      "longitude": 174.792267
+    }
+  ]
+}
