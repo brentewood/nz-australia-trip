@@ -275,3 +275,37 @@ body.lb-lock { overflow: hidden; }
   .topbar-inner { flex-wrap: wrap; row-gap: 0; padding-top: 4px; }
   .daynav { flex-basis: 100%; margin-left: 0; padding: 2px 0 8px; }
 }
+
+/* Sort control: oldest first / newest first */
+.sortbar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px;
+  margin: 34px 0 0; padding: 12px 16px;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.sortbar[hidden] { display: none; }
+.sortbar-label {
+  font-family: var(--serif); font-weight: 600; color: var(--fern-800); font-size: 16px;
+}
+.sortbar-options {
+  display: inline-flex; padding: 3px; gap: 3px;
+  background: var(--paper-2); border: 1px solid var(--line); border-radius: 999px;
+}
+.sort-btn {
+  appearance: none; border: 0; cursor: pointer;
+  font: 600 15px/1 var(--sans); color: var(--fern-800);
+  padding: 10px 16px; border-radius: 999px; background: transparent;
+  min-height: 40px;
+}
+.sort-btn:hover { background: var(--fern-100); }
+.sort-btn[aria-pressed="true"] { background: var(--fern-800); color: #f7f2e7; }
+.sort-btn:focus-visible { outline: 2px solid var(--clay); outline-offset: 2px; }
+.sortbar-status { margin-left: auto; color: var(--ink-soft); font-size: 14px; }
+.journal-part > .part:first-child { margin-top: 26px; }
+@media (max-width: 600px) {
+  .sortbar { padding: 12px; }
+  .sortbar-options { display: flex; flex: 1 1 100%; }
+  .sort-btn { flex: 1 1 50%; }
+  .sortbar-status { margin-left: 0; flex-basis: 100%; }
+  .sortbar-status:empty { display: none; }
+}
